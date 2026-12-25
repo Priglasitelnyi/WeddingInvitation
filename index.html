@@ -1,0 +1,85 @@
+<!doctype html><html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Айдарбек пен Қарагөз · 01.06.2027</title><link rel="stylesheet" href="style.css"></head>
+<body><svg class="defs" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="foil" x1="0" x2="1" y1="0" y2=".55"><stop stop-color="#81511e"/><stop offset=".33" stop-color="#d5aa59"/><stop offset=".53" stop-color="#8f5919"/><stop offset=".77" stop-color="#c9a253"/><stop offset="1" stop-color="#84511e"/></linearGradient>
+<g id="leaf" fill="none" stroke="currentColor" stroke-width=".85"><path d="M0 0 Q-16 -17 2 -44 Q16 -18 0 0 M0 0 Q-2 -15 2 -44 M0 -5 Q6 -16 4 -31 M-1 -9 Q-6 -16 0 -36 M-1 -14 Q-4 -21 1 -38"/></g>
+<g id="spray" fill="none" stroke="currentColor">
+<path d="M0 154Q76 149 106 35 M19 151Q70 129 66 38 M48 134Q94 111 139 115 M78 101Q104 78 142 74 M63 104Q41 83 42 56"/>
+<use href="#leaf" transform="translate(65 49) rotate(1)"/><use href="#leaf" transform="translate(104 44) rotate(23) scale(.9)"/>
+<use href="#leaf" transform="translate(64 92) rotate(22) scale(.8)"/><use href="#leaf" transform="translate(59 114) rotate(-34)"/>
+<use href="#leaf" transform="translate(44 139) rotate(-29) scale(.88)"/><use href="#leaf" transform="translate(78 119) rotate(107)"/>
+<use href="#leaf" transform="translate(95 89) rotate(59)"/><use href="#leaf" transform="translate(98 87) rotate(85) scale(.84)"/>
+<use href="#leaf" transform="translate(97 63) rotate(-10) scale(.7)"/><use href="#leaf" transform="translate(133 115) rotate(79) scale(.7)"/>
+<use href="#leaf" transform="translate(39 137) rotate(97) scale(1.2)"/>
+<circle cx="42" cy="54" r="3"/><circle cx="145" cy="74" r="3"/><circle cx="125" cy="101" r="2"/>
+</g>
+<g id="initials" fill="url(#foil)">
+<path d="M23 90C-4 89 7 61 24 69C7 65 6 87 23 87C49 87 75 23 99 10L103 8L86 73Q82 89 103 82Q81 99 76 82L80 63H54C43 80 34 90 23 90ZM57 59H81L94 20Q77 32 57 59Z" fill-rule="evenodd"/>
+<path d="M121 27Q140 21 141 26L130 61C159 58 153 6 188 14Q198 19 187 27C190 15 175 11 166 34C160 49 150 59 139 61Q150 63 154 81Q158 97 172 89L168 110Q166 115 163 111Q168 94 155 95C143 93 146 61 129 65L123 87Q120 96 134 93L132 96H99L100 94Q111 94 114 85L130 32Q132 26 121 29Z"/>
+<path fill="none" stroke="url(#foil)" stroke-width="1.7" d="M27 57C-6 21 78 14 113 52S190 89 193 56M41 104Q85 81 141 108"/>
+</g></defs></svg>
+<button aria-label="Музыканы қосу" aria-pressed="false" id="music" onclick="toggle()">♫</button>
+<header id="cover" class="velvet">
+<div class="book">
+<div class="lining" aria-hidden="true"><svg class="mono" aria-hidden="true" viewBox="0 0 202 120"><use href="#initials"/></svg></div>
+<div class="paper"><svg aria-hidden="true" class="spray" viewBox="0 0 170 165"><use href="#spray"/></svg><svg aria-hidden="true" class="spray" viewBox="0 0 170 165"><use href="#spray"/></svg>
+<svg class="mono" aria-hidden="true" viewBox="0 0 202 120"><use href="#initials"/></svg>
+<small>Үйлену тойы</small>
+<h1>Айдарбек<i>&amp;</i>Қарагөз</h1>
+<div class="date">01 <em>✧</em> 06 <em>✧</em> 2027</div>
+<button id="open" onclick="start()">Шақырту ашу</button>
+</div></div></header>
+<main id="invite" hidden>
+<section class="welcome">
+<figure><img src="hands.webp" alt="Қол ұстасқан қалыңдық пен күйеу жігіт" fetchpriority="high"><figcaption>Екі жүрек. Бір тағдыр. Бір махаббат.</figcaption></figure>
+<article><svg class="mono" aria-hidden="true" viewBox="0 0 202 120"><use href="#initials"/></svg><h2 tabindex="-1" id="greeting">Құрметті қонақтар!</h2><p>Ардақты ағайын-туыс, құда-жекжат, қадірлі достар! Сіздерді өміріміздің ең ерекше күні — шаңырақ көтеру тойымыздың құрметті қонағы болуға шақырамыз. Қуанышымызға ортақ болып, ақ тілектеріңізді арнасаңыздар, біз үшін үлкен бақыт!</p><div class="diamond">✧</div></article>
+</section>
+<section class="day velvet"><div><small>Той күні</small><h2>1 маусым 2027</h2><p>Сейсенбі</p><div class="rule">✧</div><small>Тойымызға дейін</small><div aria-label="Тойға дейінгі уақыт" class="countdown"><div><strong id="days">00</strong><span>күн</span></div><div><strong id="hours">00</strong><span>сағат</span></div><div><strong id="mins">00</strong><span>минут</span></div><div><strong id="secs">00</strong><span>секунд</span></div></div><p id="countnote"></p></div>
+<div class="month"><div class="calendar"><b>Дс</b><b>Сс</b><b>Ср</b><b>Бс</b><b>Жм</b><b>Сб</b><b>Жс</b><span></span><span class="chosen">1</span><span class="">2</span><span class="">3</span><span class="">4</span><span class="">5</span><span class="">6</span><span class="">7</span><span class="">8</span><span class="">9</span><span class="">10</span><span class="">11</span><span class="">12</span><span class="">13</span><span class="">14</span><span class="">15</span><span class="">16</span><span class="">17</span><span class="">18</span><span class="">19</span><span class="">20</span><span class="">21</span><span class="">22</span><span class="">23</span><span class="">24</span><span class="">25</span><span class="">26</span><span class="">27</span><span class="">28</span><span class="">29</span><span class="">30</span></div></div></section>
+<section class="location"><svg aria-hidden="true" class="spray" viewBox="0 0 170 165"><use href="#spray"/></svg><svg aria-hidden="true" class="spray" viewBox="0 0 170 165"><use href="#spray"/></svg><small>Мекенжай</small><h2>Golden Nomad</h2><p>Атырау қаласы, Самал-2 шағын ауданы,<br>Сұлтан Бейбарыс даңғылы, 494а</p><a class="btn place" href="https://2gis.kz/atyrau/firm/70000001110429341" target="_blank" rel="noopener noreferrer">Картадан көру · 2GIS ↗</a></section>
+<section class="reply velvet"><form onsubmit="event.preventDefault();send()">
+<small>Сізді асыға күтеміз</small><h2>Қатысуыңызды<br>растаңыз</h2>
+<input id="guest" aria-label="Аты-жөніңіз" placeholder="Аты-жөніңіз" autocomplete="name" required>
+<fieldset><legend>Тойға келесіз бе?</legend><label><input type="radio" name="reply" value="Иә, жалғыз келемін" checked><span>Иә, жалғыз келемін</span></label><label><input type="radio" name="reply" value="Иә, жұбайыммен келемін" ><span>Иә, жұбайыммен келемін</span></label><label><input type="radio" name="reply" value="Өкінішке қарай, келе алмаймын" ><span>Өкінішке қарай, келе алмаймын</span></label></fieldset>
+<button type="submit">WhatsApp арқылы жауап беру</button><div role="status" id="msg"></div>
+</form></section>
+<footer><svg class="mono" aria-hidden="true" viewBox="0 0 202 120"><use href="#initials"/></svg><small>Махаббатпен</small><h2>Айдарбек пен Қарагөз</h2><button onclick="resetCard()">Шақыртуды жабу</button></footer>
+</main>
+<audio id="track" src="kuiim.mp3" preload="auto" autoplay loop></audio>
+<script>
+const btn=document.getElementById('music'),track=document.getElementById('track');
+let wanted=true;
+function sync(){
+ const playing=!track.paused&&!track.error;
+ btn.textContent=playing?'Ⅱ':'♫';
+ btn.setAttribute('aria-pressed',String(playing));
+ btn.setAttribute('aria-label',playing?'Музыканы тоқтату':'Музыканы қосу');
+}
+function play(){
+ if(wanted&&track.paused)track.play().catch(sync);
+}
+function toggle(){
+ wanted=track.paused;
+ if(wanted)play();
+ else track.pause();
+}
+for(const event of ['playing','pause','error'])track.addEventListener(event,sync);
+
+
+const cover=document.getElementById('cover'), inside=document.getElementById('invite');
+function start(){
+ if(cover.classList.contains('opening'))return;
+ play();cover.classList.add('opening');
+ setTimeout(()=>{
+  inside.hidden=false;cover.hidden=true;
+  window.scrollTo(0,0);document.getElementById('greeting').focus({preventScroll:true});
+ },matchMedia('(prefers-reduced-motion: reduce)').matches?0:950);
+}
+function resetCard(){
+ inside.hidden=true;cover.hidden=false;cover.classList.remove('opening');
+ window.scrollTo(0,0);document.getElementById('open').focus({preventScroll:true})
+}
+function retry(e){if(!btn.contains(e.target))play()}
+for(const event of ['click','keydown','touchend'])document.addEventListener(event,retry,{passive:true});
+play();
+function send(){let n=document.getElementById('guest').value.trim();if(!n){document.getElementById('msg').textContent='Аты-жөніңізді енгізіңіз';return}window.open('https://wa.me/?text='+encodeURIComponent('Айдарбек & Қарагөз — '+n+': '+document.querySelector('input[name=reply]:checked').value),'_blank')}function countdown(){const target=new Date('2027-06-01T00:00:00+05:00').getTime();let n=Math.max(0,Math.floor((target-Date.now())/1000));let vals=[Math.floor(n/86400),Math.floor(n%86400/3600),Math.floor(n%3600/60),n%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));if(n===0&&Date.now()<target+86400000)document.getElementById('countnote').textContent='Бүгін — біздің ерекше күніміз!';}countdown();setInterval(countdown,1000);</script></body></html>
